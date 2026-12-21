@@ -1,6 +1,8 @@
 """Funniest excuse for sleeping through the alarm, muttered half asleep."""
 import os
 
+# Half-asleep logic: convincing the alarm it knocked on the wrong house.
+
 LINE = (
     "I did wake up, briefly, to tell the alarm it had the wrong house — and it believed me."
 )
