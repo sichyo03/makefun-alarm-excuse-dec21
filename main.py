@@ -2,8 +2,7 @@
 import os
 
 LINE = (
-    "I heard it — I thought it was my dream's fire drill, and dream-me "
-    "had already evacuated us twice and gone back for the cat."
+    "I did wake up, briefly, to tell the alarm it had the wrong house — and it believed me."
 )
 
 
